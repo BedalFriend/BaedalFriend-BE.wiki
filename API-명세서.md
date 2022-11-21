@@ -29,8 +29,8 @@
 ## Search
 | Search| Descriptions |
 |--|--|
-| **POST** /v1/posts/category/search | [카테고리검색](#카테고리검색-get-/v1/posts/category/search) | 
-| **POST** /v1/posts/search | [대댓글등록](#상세글조회-get-/v1/posts/search) | 
+| **POST** /v1/posts/category/search | [카테고리별검색](#카테고리별검색-get-/v1/posts/category/search) | 
+| **POST** /v1/posts/search | [제목검색](#제목검색-get-/v1/posts/search) | 
 
 ## chatting
 | chatting| Descriptions |
