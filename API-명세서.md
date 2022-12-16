@@ -52,8 +52,9 @@
 | chatting| Descriptions |
 |--|--|
 | **GET** /chat/channel/{roomId} | [채팅룸조회](#채팅룸조회-get-/chat/channel/{roomId}) | 
-| **POST** /chat/channel/{roomId} | [채팅룸등록](#채팅룸등록-post-/chat/channel/{roomId}) | 
-| **DELETE** /chat/channel/{roomId} | [채팅룸삭제](#채팅룸삭제-delete-/chat/channel/{roomId}) | 
+| **DELETE** /chat/channel/{roomId} | [채팅룸나가기](#채팅룸삭제-delete-/chat/channel/{roomId}) | 
+더 자세한 건 
+<a href="https://github.com/BedalFriend/BaedalFriend-BE/issues/135"></a>
 
 ## event
 | event| Descriptions |
