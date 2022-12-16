@@ -1,5 +1,5 @@
 ## API명세서
-| 멤버 | 모집글| 검색| 채팅| 이벤트 | 마이페이지 |
+| 멤버 | 모집글 | 검색 | 최근검색어 | 채팅 | 이벤트 | 마이페이지 | 리뷰 |
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
 | [member](#member) | [post](#post) | [search](#search) | [chatting](#chatting) | [event](#event) |[mypage](#mypage) |
 
@@ -13,6 +13,10 @@
 | **POST** /v1/members/reissue | [토큰 재발급](#로그아웃-post-/v1/members/reissue) | 
 | **POST** /v1/members/logout | [로그아웃](#로그아웃-post-/v1/members/logout) | 
 
+## kakao-member
+| Kakao-Members | Descriptions |
+|--|--|
+| **POST** /v1/members/kakao/callback | [카카오로그인](#카카오로그인-post-/v1/members/kakao/callback) | 
 
 ## post
 | Post | Descriptions |
@@ -29,8 +33,20 @@
 ## Search
 | Search| Descriptions |
 |--|--|
-| **POST** /v1/posts/category/search | [카테고리별검색](#카테고리별검색-get-/v1/posts/category/search) | 
-| **POST** /v1/posts/search | [제목검색](#제목검색-get-/v1/posts/search) | 
+| **GET** /v1/posts/category/search | [카테고리별검색](#카테고리별검색-get-/v1/posts/category/search) | 
+| **GET** /v1/posts/entireCategory/search | [전체카테고리검색](#전체카테고리검색-get-/v1/posts/entireCategory/search) | 
+| **GET** /v1/posts/popular/search | [인기검색](#인기검색-get-/v1/posts/popular/search) | 
+| **GET** /v1/posts/region/search | [지역검색](#지역검색-get-/v1/posts/region/search) | 
+| **GET** /v1/posts/regionCategory/search | [지역카테고리검색](#지역카테고리검색-get-/v1/posts/regionCategory/search) | 
+| **GET** /v1/posts/regionEntireCategory/search | [지역전체카테고리검색](#지역전체카테고리검색-get-/v1/posts/regionEntireCategory/search) | 
+| **GET** /v1/posts/search | [제목검색](#제목검색-get-/v1/posts/search) | 
+
+## Keyword
+| Keyword| Descriptions |
+|--|--|
+| **POST** /v1/posts/keyword/create | [최근검색어저장](#최근검색어저장-post-/v1/posts/keyword/create) | 
+| **DELETE** /v1/posts/keyword/delete | [최근검색어삭제](#최근검색어삭제-post-/v1/posts/keyword/delete) | 
+| **GET** /v1/posts/keyword/my | [최근검색어조회](#최근검색어조회-post-/v1/posts/keyword/my) | 
 
 ## chatting
 | chatting| Descriptions |
@@ -49,7 +65,18 @@
 | **PUT** /v1/events/{eventId} | [이벤트수정](#이벤트수정-put-/v1/events/{eventId}) | 
 
 ## mypage
-| Posts | Descriptions |
+| Mypages| Descriptions |
 |--|--|
-| **GET** /v1/auth/mypage | [마이페이지](#마이페이지-get-/v1/auth/mypage) | 
+| **PUT** /v1/mypages/address/{memberId} | [마이페이지](#마이페이지-put-/v1/mypages/address/{memberId}) | 
+| **PATCH** /v1/mypages/edit/{memberId} | [프로필이미지수정](#프로필이미지수정-get-/v1/mypages/edit/memberId) | 
+| **GET** /v1/mypages/info/{memberId} | [회원정보조회](#회원정보조회-get-/v1/mypages/info/memberId) | 
+| **GET** /v1/mypages/posts/{memberId} | [내가쓴게시글조회](#내가쓴게시글조회-get-/v1/mypages/posts/memberId) |
+| **DELETE** /v1/withdrawal/{memberId} | [회원탈퇴](#회원탈퇴-get-/v1/withdrawal/info/memberId) |
+
+## review
+| Review | Descriptions |
+|--|--|
+| **GET** /v1/auth/review/{postId} | [리뷰페이지조회](#리뷰페이지조회-get-/v1/auth/review/{postId}) | 
+| **POST** /v1/auth/review/{postId} | [리뷰페이지등록](#리뷰페이지등록-post-/v1/auth/review/{postId}) | 
+
 
