@@ -53,8 +53,10 @@
 <a href="https://github.com/BedalFriend/BaedalFriend-BE/issues/135">더 상세한 api</a>
 | chatting| Descriptions |
 |--|--|
-| **GET** /chat/channel/{roomId} | [채팅룸조회](#채팅룸조회-get-/chat/channel/{roomId}) | 
-| **DELETE** /chat/channel/{roomId} | [채팅룸나가기](#채팅룸삭제-delete-/chat/channel/{roomId}) | 
+| **GET** /chat/channel/{roomId} | [채팅방조회](#채팅방조회-get-/chat/channel/{roomId}) | 
+| **POST** /chat/channel/{roomId} | [채팅방입장](#채팅방입장-post-/chat/channel/{roomId}) | 
+| **PUT** /chat/channel/close/{roomId} | [공동구매종료](#공동구매종료-put-/chat/channel/close/{roomId}) | 
+| **DELETE** /chat/channel/{roomId} | [채팅룸나가기](#채팅룸나가기-delete-/chat/channel/{roomId}) | 
 
 ## event
 | event| Descriptions |
