@@ -49,8 +49,8 @@
 | **GET** /v1/posts/keyword/my | [최근검색어조회](#최근검색어조회-post-/v1/posts/keyword/my) | 
 
 ## chatting
-더 자세한 건 
-<a href="https://github.com/BedalFriend/BaedalFriend-BE/issues/135"></a>
+ 
+<a href="https://github.com/BedalFriend/BaedalFriend-BE/issues/135">더 상세한 api</a>
 | chatting| Descriptions |
 |--|--|
 | **GET** /chat/channel/{roomId} | [채팅룸조회](#채팅룸조회-get-/chat/channel/{roomId}) | 
