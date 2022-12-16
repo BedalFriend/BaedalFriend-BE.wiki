@@ -1,7 +1,7 @@
 ## API명세서
-| 멤버 | 카카오멤버 | 모집글 | 검색  | 최근검색어| 채팅 |
-| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
-| [member](#member) | [kakaoMember](#kakaoMember) | [post](#post) | [search](#search) | [keyword](#keyword) |[chatting](#chatting) |
+| 멤버 | 카카오멤버 | 모집글 | 검색  | 최근검색어| 채팅 | 이벤트 | 마이페이지 | 리뷰 |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |  :--------: | :--------: | :--------: |
+| [member](#member) | [kakaoMember](#kakaoMember) | [post](#post) | [search](#search) | [keyword](#keyword) |[chatting](#chatting) |[event](#event) |[mypage](#mypage) | [review](#review) |
 
 ---
 
