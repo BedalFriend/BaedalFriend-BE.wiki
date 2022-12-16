@@ -1,7 +1,7 @@
 ## API명세서
-| 멤버 | 모집글 | 검색 | 최근검색어 | 채팅 | 이벤트 | 마이페이지 | 리뷰 |
+| 멤버 | 카카오멤버 | 모집글 | 검색  | 최근검색어| 채팅 |
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
-| [member](#member) | [post](#post) | [search](#search) | [chatting](#chatting) | [event](#event) |[mypage](#mypage) |
+| [member](#member) | [kakaoMember](#kakaoMember) | [post](#post) | [search](#search) | [keyword](#keyword) |[chatting](#chatting) |
 
 ---
 
@@ -13,8 +13,8 @@
 | **POST** /v1/members/reissue | [토큰 재발급](#로그아웃-post-/v1/members/reissue) | 
 | **POST** /v1/members/logout | [로그아웃](#로그아웃-post-/v1/members/logout) | 
 
-## kakao-member
-| Kakao-Members | Descriptions |
+## kakaoMember
+| kakaoMember | Descriptions |
 |--|--|
 | **POST** /v1/members/kakao/callback | [카카오로그인](#카카오로그인-post-/v1/members/kakao/callback) | 
 
